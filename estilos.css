@@ -1,0 +1,208 @@
+body {
+  background: linear-gradient(135deg, #ffe8ef, #ffffff);
+}
+h1 {
+  font-size: 42px;
+  font-weight: 800;
+  text-align: center;
+  color: #ff4fa3;
+}
+
+h2 {
+  font-size: 26px;
+  font-weight: 600;
+}
+
+.header{
+background:#f35c86;
+color:white;
+text-align:center;
+padding:40px 20px;
+}
+
+.cta{
+display:inline-block;
+background:white;
+color:#b33b5d;
+padding:12px 20px;
+border-radius:20px;
+text-decoration:none;
+margin-top:10px;
+}
+
+.container{
+max-width:1100px;
+margin:auto;
+padding:20px;
+display:flex;
+gap:20px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+flex:1;
+}
+
+
+
+
+.btn-wsp{
+width:100%;
+background:#25d366;
+color:white;
+border:none;
+padding:12px;
+border-radius:10px;
+cursor:pointer;
+}
+
+.total{
+font-weight:bold;
+margin:10px 0;
+}
+.logo{
+width:160px;
+margin-bottom:10px;
+}
+
+.card{
+background:#fff;
+border-radius:12px;
+padding:12px;
+box-shadow:0 4px 12px rgba(0,0,0,0.1);
+transition:transform .3s, box-shadow .3s;
+overflow:hidden;
+}
+
+.card:hover{
+transform:scale(1.05);
+box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+.card img{
+width:100%;
+transition:transform .3s;
+}
+
+.card:hover img{
+transform:scale(1.1);
+}
+
+button{
+font-size:14px;
+letter-spacing:.3px;
+}
+
+button:hover {
+  background: #e63d8e;
+  transform: scale(1.05);
+}
+
+button:active{
+transform:scale(.95);
+}
+#count{
+background:red;
+color:#fff;
+padding:2px 7px;
+border-radius:50%;
+font-size:12px;
+margin-left:5px;
+}
+.producto{
+animation:fadeIn .5s ease;
+}
+
+@keyframes fadeIn{
+from{opacity:0; transform:translateY(10px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+.producto:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 28px rgba(0,0,0,0.15);
+}
+
+.producto img {
+  width: 100%;
+  border-radius: 12px;
+}
+.producto:hover img {
+  transform: scale(1.05);
+}
+.badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: #ff4d6d;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.precios {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.precio {
+  font-size: 20px;
+  font-weight: 700;
+  color: #ff4d6d;
+}
+
+.precio-viejo {
+  text-decoration: line-through;
+  color: #aaa;
+  font-size: 14px;
+}
+#carrito {
+  position: fixed;
+  right: 20px;
+  top: 80px;
+  width: 280px;
+  background: #fff;
+  border-radius: 20px;
+  padding: 18px;
+  box-shadow: 0 12px 28px rgba(0,0,0,0.15);
+}
+.contenedor-productos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 10px;
+}
+
+.hero{
+box-shadow:0 6px 20px rgba(0,0,0,0.1);
+}
+
+.hero img {
+  width: 110px;
+  margin-bottom: 14px;
+}
+
+.hero p {
+  opacity: 0.9;
+  margin-bottom: 20px;
+}
+.hero button {
+  background: white;
+  color: #f35c86;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 24px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.hero button:hover {
+  transform: scale(1.05);
+}
